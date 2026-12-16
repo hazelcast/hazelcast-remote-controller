@@ -48,7 +48,7 @@
 
         <hazelcast.version>4.0</hazelcast.version>
         <thrift.version>0.13.0</thrift.version>
-        <zip4j.version>2.9.1</zip4j.version>
+        <zip4j.version>2.12.0</zip4j.version>
         <okhttp.version>3.9.0</okhttp.version>
     </properties>
 
